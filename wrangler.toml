@@ -1,0 +1,17 @@
+name = "nexus-study"
+compatibility_date = "2026-01-01"
+pages_build_output_dir = "cloudflare-deploy"
+
+# Optional: Set variables in Cloudflare Pages > Settings > Environment variables
+# [vars]
+# ARYAVIDYA_ORIGIN = "https://stream.aryavidya.cc"
+# TURNSTILE_SITE_KEY = ""
+# TURNSTILE_SECRET_KEY = ""
+# GATE_SECRET = ""
+# VERIFY_SECRET = ""
+# AROLINK_API_KEY = ""
+# AROLINK_API_URL = "https://arolinks.com/api"
+# VPLINK_API_KEY = ""
+# VPLINK_API_URL = "https://vplink.in/api"
+# SHORTENER_PROVIDER = ""
+# DISABLE_DOMAIN_LOCK = "0"
